@@ -1,0 +1,9 @@
+name: taxid-minting
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python
+  - pandas
+  - pygbif
+  - openpyxl
