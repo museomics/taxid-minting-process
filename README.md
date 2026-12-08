@@ -23,17 +23,9 @@ The full pipeline involves **8 scripts** and several manual steps. **Step by ste
 ---
 
 ## Requirements
-
-- Python 3.8+
-- `pandas`
-- `requests`
-- `pygbif`
-- `openpyxl` (for `.xlsx` output in later steps)
-
-Install dependencies:
-
-```bash
-pip install pandas requests pygbif openpyxl
+All dependencies are handled via Conda, and contained within `taxid-minting.yaml`. After cloning the repository, the following command will create the conda environment `taxid-minting`:
+```
+conda env create -f taxid-minting.yaml
 ```
 
 Internet access is required for ENA and GBIF API queries. API rate limits are respected internally by each script (ENA: 25 queries/second; GBIF: ~10 queries/second).
